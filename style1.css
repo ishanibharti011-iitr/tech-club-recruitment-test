@@ -1,0 +1,123 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* ===== Background ===== */
+body {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #0f0c29,
+        #302b63,
+        #24243e,
+        #3a0ca3
+    );
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+    color: white;
+}
+
+/* ===== Main Card ===== */
+.main-container {
+    max-width: 900px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(20px);
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 
+        0 25px 60px rgba(0, 0, 0, 0.6),
+        0 0 40px rgba(90, 70, 255, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    transition: 0.4s ease;
+}
+
+/* Subtle hover glow */
+.main-container:hover {
+    box-shadow: 
+        0 25px 60px rgba(0, 0, 0, 0.7),
+        0 0 60px rgba(140, 90, 255, 0.5);
+}
+
+/* ===== Headings ===== */
+h1 {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 5px;
+    background: linear-gradient(90deg, #4cc9f0, #c77dff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+h3 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-weight: 400;
+    color: #d0c7ff;
+}
+
+h4 {
+    margin-top: 30px;
+    margin-bottom: 12px;
+    font-size: 20px;
+    color: #c77dff;
+}
+
+h5 {
+    margin-top: 20px;
+    margin-bottom: 8px;
+    color: #4cc9f0;
+}
+
+/* ===== Paragraphs ===== */
+p {
+    margin-bottom: 14px;
+    line-height: 1.7;
+    color: #e5e5ff;
+}
+
+/* ===== Lists ===== */
+ul {
+    margin-left: 25px;
+    margin-bottom: 15px;
+}
+
+ul li {
+    margin-bottom: 6px;
+}
+
+/* ===== Button ===== */
+button {
+    display: block;
+    margin: 40px auto 0;
+    padding: 14px 45px;
+    font-size: 16px;
+    border-radius: 30px;
+    border: none;
+    background: linear-gradient(90deg, #4361ee, #7209b7);
+    color: white;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 30px rgba(114, 9, 183, 0.6);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .main-container {
+        padding: 30px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+}

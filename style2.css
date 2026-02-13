@@ -1,0 +1,117 @@
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* ===== Background ===== */
+body {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #0f0c29,
+        #302b63,
+        #3a0ca3
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    color: white;
+}
+
+/* ===== Main Container ===== */
+.container {
+    width: 100%;
+    max-width: 700px;
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(18px);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 
+        0 25px 60px rgba(0, 0, 0, 0.6),
+        0 0 40px rgba(140, 90, 255, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* ===== Heading ===== */
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+    background: linear-gradient(90deg, #4cc9f0, #c77dff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* ===== Form Groups ===== */
+form div {
+    margin-bottom: 20px;
+}
+
+/* ===== Labels ===== */
+label {
+    font-size: 14px;
+    color: #e0d7ff;
+}
+
+/* ===== Inputs ===== */
+input[type="text"] {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+/* Input focus glow */
+input[type="text"]:focus {
+    border: 1px solid #c77dff;
+    box-shadow: 0 0 10px rgba(199, 125, 255, 0.7);
+}
+
+/* ===== Radio Buttons ===== */
+input[type="radio"] {
+    accent-color: #7209b7;
+    margin-right: 6px;
+}
+
+/* Radio Group spacing */
+form p {
+    margin-bottom: 8px;
+    color: #c77dff;
+    font-weight: 500;
+}
+
+/* ===== Button ===== */
+button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 25px;
+    border: none;
+    background: linear-gradient(90deg, #4361ee, #7209b7);
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* Button hover */
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(114, 9, 183, 0.6);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+    .container {
+        padding: 25px;
+    }
+}
